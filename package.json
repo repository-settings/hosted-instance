@@ -35,7 +35,7 @@
   "devDependencies": {
     "@cucumber/cucumber": "12.9.0",
     "commitlint-config-travi": "1.4.74",
-    "cz-conventional-changelog": "3.3.0",
+    "cz-conventional-changelog": "5.0.1",
     "gplint": "2.6.2",
     "husky": "9.1.7",
     "lockfile-lint": "5.1.1",
